@@ -1,5 +1,3 @@
-# .github
-
 **Open Knowledge Sweden**  
 **Öppen kunskap för ett öppet, demokratiskt och hållbart samhälle**
 
